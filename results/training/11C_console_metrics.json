@@ -1,0 +1,424 @@
+{
+  "source": "User-supplied 11C console log, parsed metric records; not original training_report.json",
+  "baseline": {
+    "plantvillage_validation": {
+      "n": 760,
+      "classes_present": 38,
+      "top1": 0.942105233669281,
+      "top5": 0.9947368502616882,
+      "macro_f1_present": 0.9412863685170475,
+      "crop_accuracy": 0.9894737005233765
+    },
+    "plantdoc_validation": {
+      "n": 199,
+      "classes_present": 23,
+      "top1": 0.28140702843666077,
+      "top5": 0.6281406879425049,
+      "macro_f1_present": 0.2728075379776703,
+      "crop_accuracy": 0.5829145908355713
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 2.133145027810877,
+      "plantvillage_validation": {
+        "n": 760,
+        "classes_present": 38,
+        "top1": 0.9026315808296204,
+        "top5": 0.99210524559021,
+        "macro_f1_present": 0.898551416997472,
+        "crop_accuracy": 0.9736841917037964
+      },
+      "plantdoc_validation": {
+        "n": 199,
+        "classes_present": 23,
+        "top1": 0.37688443064689636,
+        "top5": 0.7939698696136475,
+        "macro_f1_present": 0.3712749383978156,
+        "crop_accuracy": 0.6381909251213074
+      }
+    },
+    {
+      "epoch": 2,
+      "loss": 1.5907758062536066,
+      "plantvillage_validation": {
+        "n": 760,
+        "classes_present": 38,
+        "top1": 0.9052631855010986,
+        "top5": 0.99210524559021,
+        "macro_f1_present": 0.9037068991784779,
+        "crop_accuracy": 0.9723684191703796
+      },
+      "plantdoc_validation": {
+        "n": 199,
+        "classes_present": 23,
+        "top1": 0.42211055755615234,
+        "top5": 0.8090452551841736,
+        "macro_f1_present": 0.43696814231396686,
+        "crop_accuracy": 0.6532663106918335
+      }
+    },
+    {
+      "epoch": 3,
+      "loss": 1.3450680754401467,
+      "plantvillage_validation": {
+        "n": 760,
+        "classes_present": 38,
+        "top1": 0.9105263352394104,
+        "top5": 0.9934210777282715,
+        "macro_f1_present": 0.9090111314108495,
+        "crop_accuracy": 0.9750000238418579
+      },
+      "plantdoc_validation": {
+        "n": 199,
+        "classes_present": 23,
+        "top1": 0.43216079473495483,
+        "top5": 0.8291457295417786,
+        "macro_f1_present": 0.4473325517106645,
+        "crop_accuracy": 0.6532663106918335
+      }
+    },
+    {
+      "epoch": 4,
+      "loss": 1.1475181146101519,
+      "plantvillage_validation": {
+        "n": 760,
+        "classes_present": 38,
+        "top1": 0.9276315569877625,
+        "top5": 0.9934210777282715,
+        "macro_f1_present": 0.9264829317848051,
+        "crop_accuracy": 0.9789473414421082
+      },
+      "plantdoc_validation": {
+        "n": 199,
+        "classes_present": 23,
+        "top1": 0.4623115658760071,
+        "top5": 0.8442211151123047,
+        "macro_f1_present": 0.47829762115387775,
+        "crop_accuracy": 0.6884422302246094
+      }
+    },
+    {
+      "epoch": 5,
+      "loss": 1.0603119340809908,
+      "plantvillage_validation": {
+        "n": 760,
+        "classes_present": 38,
+        "top1": 0.928947389125824,
+        "top5": 0.9934210777282715,
+        "macro_f1_present": 0.9276291164390333,
+        "crop_accuracy": 0.9789473414421082
+      },
+      "plantdoc_validation": {
+        "n": 199,
+        "classes_present": 23,
+        "top1": 0.5075376629829407,
+        "top5": 0.8542713522911072,
+        "macro_f1_present": 0.5180972019293638,
+        "crop_accuracy": 0.7085427045822144
+      }
+    },
+    {
+      "epoch": 6,
+      "loss": 0.9375896323810924,
+      "plantvillage_validation": {
+        "n": 760,
+        "classes_present": 38,
+        "top1": 0.9276315569877625,
+        "top5": 0.9934210777282715,
+        "macro_f1_present": 0.926213884006687,
+        "crop_accuracy": 0.9789473414421082
+      },
+      "plantdoc_validation": {
+        "n": 199,
+        "classes_present": 23,
+        "top1": 0.4974874258041382,
+        "top5": 0.8643215894699097,
+        "macro_f1_present": 0.5140599669402773,
+        "crop_accuracy": 0.6984924674034119
+      }
+    },
+    {
+      "epoch": 7,
+      "loss": 0.9005098429593172,
+      "plantvillage_validation": {
+        "n": 760,
+        "classes_present": 38,
+        "top1": 0.9276315569877625,
+        "top5": 0.9934210777282715,
+        "macro_f1_present": 0.9260845183009462,
+        "crop_accuracy": 0.9789473414421082
+      },
+      "plantdoc_validation": {
+        "n": 199,
+        "classes_present": 23,
+        "top1": 0.4874371886253357,
+        "top5": 0.8743718862533569,
+        "macro_f1_present": 0.49934998973388484,
+        "crop_accuracy": 0.6984924674034119
+      }
+    },
+    {
+      "epoch": 8,
+      "loss": 0.8321239287203008,
+      "plantvillage_validation": {
+        "n": 760,
+        "classes_present": 38,
+        "top1": 0.9315789341926575,
+        "top5": 0.9934210777282715,
+        "macro_f1_present": 0.9301083936653028,
+        "crop_accuracy": 0.9828947186470032
+      },
+      "plantdoc_validation": {
+        "n": 199,
+        "classes_present": 23,
+        "top1": 0.5276381969451904,
+        "top5": 0.8844221234321594,
+        "macro_f1_present": 0.534433033576256,
+        "crop_accuracy": 0.733668327331543
+      }
+    },
+    {
+      "epoch": 9,
+      "loss": 0.7908448652787642,
+      "plantvillage_validation": {
+        "n": 760,
+        "classes_present": 38,
+        "top1": 0.9276315569877625,
+        "top5": 0.9934210777282715,
+        "macro_f1_present": 0.9264251988490059,
+        "crop_accuracy": 0.9815789461135864
+      },
+      "plantdoc_validation": {
+        "n": 199,
+        "classes_present": 23,
+        "top1": 0.5075376629829407,
+        "top5": 0.8793969750404358,
+        "macro_f1_present": 0.51854740546691,
+        "crop_accuracy": 0.7085427045822144
+      }
+    },
+    {
+      "epoch": 10,
+      "loss": 0.7547236301682212,
+      "plantvillage_validation": {
+        "n": 760,
+        "classes_present": 38,
+        "top1": 0.928947389125824,
+        "top5": 0.9947368502616882,
+        "macro_f1_present": 0.9277697115728173,
+        "crop_accuracy": 0.9815789461135864
+      },
+      "plantdoc_validation": {
+        "n": 199,
+        "classes_present": 23,
+        "top1": 0.5326633453369141,
+        "top5": 0.8994975090026855,
+        "macro_f1_present": 0.5440178907217598,
+        "crop_accuracy": 0.733668327331543
+      }
+    },
+    {
+      "epoch": 11,
+      "loss": 0.7334209095348011,
+      "plantvillage_validation": {
+        "n": 760,
+        "classes_present": 38,
+        "top1": 0.9276315569877625,
+        "top5": 0.9947368502616882,
+        "macro_f1_present": 0.9267210635036975,
+        "crop_accuracy": 0.9802631735801697
+      },
+      "plantdoc_validation": {
+        "n": 199,
+        "classes_present": 23,
+        "top1": 0.552763819694519,
+        "top5": 0.8994975090026855,
+        "macro_f1_present": 0.5611676909794745,
+        "crop_accuracy": 0.7487437129020691
+      }
+    },
+    {
+      "epoch": 12,
+      "loss": 0.6914547031575983,
+      "plantvillage_validation": {
+        "n": 760,
+        "classes_present": 38,
+        "top1": 0.9236842393875122,
+        "top5": 0.9947368502616882,
+        "macro_f1_present": 0.9225224947425522,
+        "crop_accuracy": 0.9789473414421082
+      },
+      "plantdoc_validation": {
+        "n": 199,
+        "classes_present": 23,
+        "top1": 0.5427135825157166,
+        "top5": 0.8994975090026855,
+        "macro_f1_present": 0.5460170176493399,
+        "crop_accuracy": 0.7437185645103455
+      }
+    },
+    {
+      "epoch": 13,
+      "loss": 0.6508211195468903,
+      "plantvillage_validation": {
+        "n": 760,
+        "classes_present": 38,
+        "top1": 0.9223684072494507,
+        "top5": 0.9934210777282715,
+        "macro_f1_present": 0.9220047518910975,
+        "crop_accuracy": 0.9802631735801697
+      },
+      "plantdoc_validation": {
+        "n": 199,
+        "classes_present": 23,
+        "top1": 0.5376884341239929,
+        "top5": 0.9045225977897644,
+        "macro_f1_present": 0.5429416284497722,
+        "crop_accuracy": 0.7437185645103455
+      }
+    },
+    {
+      "epoch": 14,
+      "loss": 0.6367699872363698,
+      "plantvillage_validation": {
+        "n": 760,
+        "classes_present": 38,
+        "top1": 0.925000011920929,
+        "top5": 0.9947368502616882,
+        "macro_f1_present": 0.9240264805436276,
+        "crop_accuracy": 0.9789473414421082
+      },
+      "plantdoc_validation": {
+        "n": 199,
+        "classes_present": 23,
+        "top1": 0.5477386713027954,
+        "top5": 0.9045225977897644,
+        "macro_f1_present": 0.5542695664028338,
+        "crop_accuracy": 0.7487437129020691
+      }
+    },
+    {
+      "epoch": 15,
+      "loss": 0.6008410074494102,
+      "plantvillage_validation": {
+        "n": 760,
+        "classes_present": 38,
+        "top1": 0.925000011920929,
+        "top5": 0.9947368502616882,
+        "macro_f1_present": 0.92384602592131,
+        "crop_accuracy": 0.9789473414421082
+      },
+      "plantdoc_validation": {
+        "n": 199,
+        "classes_present": 23,
+        "top1": 0.552763819694519,
+        "top5": 0.9045225977897644,
+        "macro_f1_present": 0.5572190638215675,
+        "crop_accuracy": 0.7638190984725952
+      }
+    },
+    {
+      "epoch": 16,
+      "loss": 0.5850955280390653,
+      "plantvillage_validation": {
+        "n": 760,
+        "classes_present": 38,
+        "top1": 0.925000011920929,
+        "top5": 0.996052622795105,
+        "macro_f1_present": 0.9236758860399155,
+        "crop_accuracy": 0.9828947186470032
+      },
+      "plantdoc_validation": {
+        "n": 199,
+        "classes_present": 23,
+        "top1": 0.5678392052650452,
+        "top5": 0.8994975090026855,
+        "macro_f1_present": 0.5740203238639157,
+        "crop_accuracy": 0.7688442468643188
+      }
+    },
+    {
+      "epoch": 17,
+      "loss": 0.5599156032909046,
+      "plantvillage_validation": {
+        "n": 760,
+        "classes_present": 38,
+        "top1": 0.9197368621826172,
+        "top5": 0.996052622795105,
+        "macro_f1_present": 0.918579492115339,
+        "crop_accuracy": 0.9789473414421082
+      },
+      "plantdoc_validation": {
+        "n": 199,
+        "classes_present": 23,
+        "top1": 0.5628140568733215,
+        "top5": 0.9045225977897644,
+        "macro_f1_present": 0.5675417031740956,
+        "crop_accuracy": 0.7688442468643188
+      }
+    },
+    {
+      "epoch": 18,
+      "loss": 0.5689542499455539,
+      "plantvillage_validation": {
+        "n": 760,
+        "classes_present": 38,
+        "top1": 0.9197368621826172,
+        "top5": 0.996052622795105,
+        "macro_f1_present": 0.9188164530523155,
+        "crop_accuracy": 0.9763157963752747
+      },
+      "plantdoc_validation": {
+        "n": 199,
+        "classes_present": 23,
+        "top1": 0.5678392052650452,
+        "top5": 0.8994975090026855,
+        "macro_f1_present": 0.5719309683302145,
+        "crop_accuracy": 0.7688442468643188
+      }
+    },
+    {
+      "epoch": 19,
+      "loss": 0.5338124204765666,
+      "plantvillage_validation": {
+        "n": 760,
+        "classes_present": 38,
+        "top1": 0.9236842393875122,
+        "top5": 0.996052622795105,
+        "macro_f1_present": 0.9228278322483507,
+        "crop_accuracy": 0.9815789461135864
+      },
+      "plantdoc_validation": {
+        "n": 199,
+        "classes_present": 23,
+        "top1": 0.572864294052124,
+        "top5": 0.909547746181488,
+        "macro_f1_present": 0.5814028604359681,
+        "crop_accuracy": 0.7688442468643188
+      }
+    },
+    {
+      "epoch": 20,
+      "loss": 0.5312956544485959,
+      "plantvillage_validation": {
+        "n": 760,
+        "classes_present": 38,
+        "top1": 0.9263157844543457,
+        "top5": 0.996052622795105,
+        "macro_f1_present": 0.9251341444787561,
+        "crop_accuracy": 0.9789473414421082
+      },
+      "plantdoc_validation": {
+        "n": 199,
+        "classes_present": 23,
+        "top1": 0.5778894424438477,
+        "top5": 0.8994975090026855,
+        "macro_f1_present": 0.5826718886434923,
+        "crop_accuracy": 0.7638190984725952
+      }
+    }
+  ],
+  "reported_saved_checkpoint": true
+}

@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+data/
+external11e/
+manifest.csv
+!results/plantwild/manifest.csv
+dataset_report.json
+outputs/cache11d/
+outputs/pending*
+outputs/advanced_previous*
+outputs/advanced_progress.json
+outputs/training_report.json
+outputs/check_report.json
+outputs/11E/
+LeafVision_11E_RESULTS.zip
+
+# Local publication helper, not part of the delivered source tree
+PUBLISH_GITHUB.cmd

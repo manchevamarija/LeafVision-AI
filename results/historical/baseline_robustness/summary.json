@@ -1,0 +1,58 @@
+{
+  "n_images": 380,
+  "source": "User-supplied labeled images; NOT step 05 feature vectors",
+  "conditions": [
+    {
+      "condition": "original",
+      "n": 380,
+      "top1_accuracy": 0.9368421052631579,
+      "top5_accuracy": 0.9921052631578947,
+      "delta_top1_pp": 0.0
+    },
+    {
+      "condition": "dark_0.65",
+      "n": 380,
+      "top1_accuracy": 0.9263157894736842,
+      "top5_accuracy": 0.9868421052631579,
+      "delta_top1_pp": -1.0526315789473717
+    },
+    {
+      "condition": "bright_1.35",
+      "n": 380,
+      "top1_accuracy": 0.9368421052631579,
+      "top5_accuracy": 0.9947368421052631,
+      "delta_top1_pp": 0.0
+    },
+    {
+      "condition": "blur_1.5",
+      "n": 380,
+      "top1_accuracy": 0.7763157894736842,
+      "top5_accuracy": 0.9736842105263158,
+      "delta_top1_pp": -16.052631578947373
+    },
+    {
+      "condition": "rotate_15",
+      "n": 380,
+      "top1_accuracy": 0.9315789473684211,
+      "top5_accuracy": 0.9947368421052631,
+      "delta_top1_pp": -0.5263157894736858
+    },
+    {
+      "condition": "jpeg_35",
+      "n": 380,
+      "top1_accuracy": 0.9131578947368421,
+      "top5_accuracy": 0.9921052631578947,
+      "delta_top1_pp": -2.3684210526315863
+    },
+    {
+      "condition": "noise_10",
+      "n": 380,
+      "top1_accuracy": 0.9263157894736842,
+      "top5_accuracy": 0.9947368421052631,
+      "delta_top1_pp": -1.0526315789473717
+    }
+  ],
+  "skipped": 0,
+  "seed": 2027,
+  "note": "Only interpretable as accuracy if labels are verified. This is not a test of real-world domain shift unless images are independently sourced."
+}
