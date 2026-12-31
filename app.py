@@ -21,9 +21,12 @@ ar={}
 if advanced_report.is_file():
     try:ar=json.loads(advanced_report.read_text(encoding='utf8'))
     except (ValueError,OSError):pass
-if adapted.is_file() and ar.get('initial_sha256')==hashlib.sha256(adapted.read_bytes()).hexdigest():
+@st.cache_data(show_spinner=False)
+def checkpoint_hash(path,stamp):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+if adapted.is_file() and ar.get('initial_sha256')==checkpoint_hash(adapted,adapted.stat().st_mtime_ns):
     available.append('Domain-adapted · 11C')
-if advanced.is_file() and ar.get('selected') and ar.get('checkpoint_sha256')==hashlib.sha256(advanced.read_bytes()).hexdigest():
+if advanced.is_file() and ar.get('selected') and ar.get('checkpoint_sha256')==checkpoint_hash(advanced,advanced.stat().st_mtime_ns):
     available.append('Advanced 11D · експериментален')
 kind=st.sidebar.selectbox('Класификатор',available,index=len(available)-1)
 path=advanced if kind.startswith('Advanced') else adapted if kind.startswith('Domain') else ROOT/'head38.pt'

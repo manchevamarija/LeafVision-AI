@@ -6,7 +6,7 @@ import numpy as np
 import torch
 from core import ROOT,load_model,image_open,predict,head_checkpoint
 from external_prepare import DEST,hash_file
-from verify_package import verify
+from verify_package import verify,manifest_matches
 OUT=ROOT/'outputs'/'11E'
 def ci(k,n):
     if not n:return [None,None]
@@ -34,7 +34,7 @@ def paired(a,b):
 def main():
     r=verify();protocol=json.loads((DEST/'protocol.json').read_text(encoding='utf8'))
     f=DEST/'manifest.csv'
-    if hash_file(f)!=protocol['manifest_sha256']:raise ValueError('Manifest hash mismatch')
+    if not manifest_matches(f.read_bytes(),protocol['manifest_sha256']):raise ValueError('Manifest hash mismatch')
     with f.open(encoding='utf8',newline='') as fp:rows=list(csv.DictReader(fp))
     if len(rows)!=protocol['n'] or not rows:raise ValueError('Invalid sample count')
     dev=set(r['development_image_hashes']);seen=set();labs=list(head_checkpoint()['labels'])

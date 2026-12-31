@@ -110,7 +110,17 @@ python verify_package.py
 python check.py
 ```
 
-The first command verifies the packaged evidence with the Python standard library. The second uses installed ML dependencies for a runtime smoke test; it is not an accuracy test. On Windows, `CHECK.cmd` installs dependencies and launches the runtime check.
+`verify_package.py` uses only the Python standard library and works without PyTorch. The second uses installed ML dependencies for a runtime smoke test; it is not an accuracy test. On Windows, `CHECK.cmd` installs dependencies and launches the runtime check.
+
+Run `download_plantdoc.py` and the training scripts from the repository root in a separate working copy because the downloader reads `head38.pt` and writes `manifest.csv` in the current directory.
+
+## Tests
+
+Install the optional test runner with `python -m pip install pytest`, then run the tests without model files, downloads or a GPU.
+
+```bash
+python -m pytest tests -q
+```
 
 ## Experimental results
 

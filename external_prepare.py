@@ -3,6 +3,7 @@ import argparse, collections, hashlib, io, json, os, re, shutil, time, urllib.re
 from pathlib import Path, PurePosixPath
 import numpy as np
 from PIL import Image, ImageOps
+from verify_package import manifest_matches
 ROOT=Path(__file__).resolve().parent
 DEST=ROOT/'external11e'
 URL='https://huggingface.co/datasets/uqtwei2/PlantWild/resolve/20c1686ce48c0c40b4dba7e2d6faf886010b74fd/plantwild.zip'
@@ -191,7 +192,7 @@ def main():
     DEST.mkdir(exist_ok=True);manifest=DEST/'manifest.csv';protocol=DEST/'protocol.json'
     if manifest.exists() and protocol.exists():
         p=json.loads(protocol.read_text(encoding='utf8'))
-        if p['manifest_sha256']!=hash_file(manifest):raise ValueError('Frozen manifest changed')
+        if not manifest_matches(manifest.read_bytes(),p['manifest_sha256']):raise ValueError('Frozen manifest changed')
         with manifest.open(encoding='utf8',newline='') as f:rows=list(csv.DictReader(f))
         if not rows or any(hash_file(DEST/r['path'])!=r['sha256'] for r in rows):raise ValueError('Frozen test images changed')
         print('Reusing frozen 11E manifest:',len(rows),'images',flush=True);return

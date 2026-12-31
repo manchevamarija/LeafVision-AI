@@ -1,3 +1,4 @@
+from functools import lru_cache
 from pathlib import Path
 import numpy as np
 import torch
@@ -49,15 +50,19 @@ def gradcam(model,img,target=None):
     cam=(cam-cam.min())/spread if spread>1e-12 else np.zeros_like(cam)
     return np.asarray(CROP(img)),cam,i,spread>1e-12
 
+@lru_cache(maxsize=1)
+def _segmenter():
+    from seg_model import LeafUNet
+    seg=LeafUNet()
+    seg.load_state_dict(torch.load(ROOT/'models/best_seg06b.pt',map_location='cpu',weights_only=True),strict=True)
+    return seg.eval()
+
 def segment(img):
     import cv2 as cv
-    from seg_model import LeafUNet
     from lab import analyse
     rgb=np.asarray(img.resize((256,256)))
     _,leaf,suspect=analyse(rgb)
-    seg=LeafUNet()
-    seg.load_state_dict(torch.load(ROOT/'models/best_seg06b.pt',map_location='cpu',weights_only=True),strict=True)
-    seg.eval()
+    seg=_segmenter()
     with torch.inference_mode(): lesion=seg(torch.from_numpy(rgb.copy()).permute(2,0,1)[None].float()/255).sigmoid()[0].numpy()>=.5
     overlay=rgb.copy()
     overlay[lesion]=(0.55*rgb[lesion]+0.45*np.array([255,110,40])).astype(np.uint8)

@@ -2,6 +2,11 @@
 from pathlib import Path
 import hashlib,json,zipfile,csv,io
 ROOT=Path(__file__).resolve().parent
+def manifest_matches(raw,expected):
+    # Git may have converted the original CSV from CRLF to LF.
+    lf=raw.replace(b'\r\n',b'\n')
+    return any(hashlib.sha256(data).hexdigest()==expected for data in (lf,lf.replace(b'\n',b'\r\n')))
+
 def verify():
     out=ROOT/'outputs';r=json.loads((out/'advanced_report.json').read_text(encoding='utf8'))
     for n,k in [('advanced38.pt','checkpoint_sha256'),('adapted_head38.pt','initial_sha256')]:
@@ -24,7 +29,7 @@ def verify():
     if ext.is_dir():
         er=json.loads((ext/'external_report.json').read_text(encoding='utf8'))
         raw=(ext/'manifest.csv').read_bytes()
-        assert hashlib.sha256(raw).hexdigest()==er['protocol']['manifest_sha256']
+        assert manifest_matches(raw,er['protocol']['manifest_sha256'])
         rows=list(csv.DictReader(io.StringIO(raw.decode('utf8'))))
         labels={v['sha256']:v['label'] for v in rows}
         assert len(rows)==len(labels)==er['protocol']['n']==580
